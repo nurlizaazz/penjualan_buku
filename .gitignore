@@ -1,0 +1,14 @@
+# Konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# File sistem macOS
+.DS_Store
+
+# Konfigurasi editor
+.vscode/
+.idea/
+
+# File log
+*.log
